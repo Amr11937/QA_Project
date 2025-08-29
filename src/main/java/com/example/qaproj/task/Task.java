@@ -1,4 +1,4 @@
-package com.example.qacursor.task;
+package com.example.qaproj.task;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;

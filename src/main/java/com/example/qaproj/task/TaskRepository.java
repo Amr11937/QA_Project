@@ -1,4 +1,4 @@
-package com.example.qacursor.task;
+package com.example.qaproj.task;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 

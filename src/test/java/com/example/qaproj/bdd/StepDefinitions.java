@@ -1,7 +1,7 @@
-package com.example.qacursor.bdd;
+package com.example.qaproj.bdd;
 
-import com.example.qacursor.task.Task;
-import com.example.qacursor.task.TaskService;
+import com.example.qaproj.task.Task;
+import com.example.qaproj.task.TaskService;
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;

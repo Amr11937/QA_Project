@@ -1,4 +1,4 @@
-package com.example.qacursor.task;
+package com.example.qaproj.task;
 
 import jakarta.validation.ValidationException;
 import org.junit.jupiter.api.BeforeEach;

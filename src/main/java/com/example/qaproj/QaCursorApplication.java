@@ -1,4 +1,4 @@
-package com.example.qacursor;
+package com.example.qaproj;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

@@ -1,4 +1,4 @@
-package com.example.qacursor.task;
+package com.example.qaproj.task;
 
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
@@ -18,7 +18,7 @@ public class TaskController {
     public TaskController(TaskService taskService) {
         this.taskService = taskService;
     }
-
+//test comment
     @GetMapping("/")
     public String home(Model model) {
         model.addAttribute("tasks", taskService.listTasks());

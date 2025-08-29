@@ -1,4 +1,4 @@
-package com.example.qacursor.task;
+package com.example.qaproj.task;
 
 import io.restassured.RestAssured;
 import io.restassured.http.ContentType;

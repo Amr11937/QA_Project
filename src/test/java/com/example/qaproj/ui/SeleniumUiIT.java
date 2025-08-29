@@ -1,4 +1,4 @@
-package com.example.qacursor.ui;
+package com.example.qaproj.ui;
 
 import io.github.bonigarcia.wdm.WebDriverManager;
 import org.junit.jupiter.api.*;

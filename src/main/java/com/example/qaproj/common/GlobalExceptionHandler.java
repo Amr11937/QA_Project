@@ -1,4 +1,4 @@
-package com.example.qacursor.common;
+package com.example.qaproj.common;
 
 import jakarta.validation.ValidationException;
 import org.springframework.http.HttpStatus;

@@ -1,4 +1,4 @@
-## QA Cursor Project
+## QA  Project
 
 Spring Boot demo app covering TDD, BDD, Selenium/UI, API tests, CI, JMeter, and basic security/usability.
 
